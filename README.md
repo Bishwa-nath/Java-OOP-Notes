@@ -30,7 +30,7 @@ Beginner-friendly Java Object-Oriented Programming notes. Every topic has its ow
 | 12 | 	Access modifier | [12-access-modifier.md](12-access-modifier.md) |
 | 13 | 	The Object Class (`toString`, `equals`, `hashCode`) | [13-object-class.md](13-object-class.md) |
 | 14 | 	Composition vs Inheritance | [14-composition-vs-inheritance.md](14-composition-vs-inheritance.md) |
-| 15 | Exception Handling Basics | [14-exception-handling.md](14-exception-handling.md) |
+| 15 | Exception Handling Basics | [15-exception-handling.md](15-exception-handling.md) |
 
 ## Suggested learning order
 
